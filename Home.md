@@ -50,9 +50,9 @@
 ### 섹션 3. 데이터 바인딩
 2 강의
 38 : 33
-- 데이터 바인딩 추상화: PropertyEditor
+- [[데이터 바인딩 추상화: PropertyEditor]]
 13 : 09
-- 데이터 바인딩 추상화: Converter와 Formatter
+- [[데이터 바인딩 추상화: Converter와 Formatter]]
 25 : 24
 
 ### 섹션 4. SpEL
