@@ -1,4 +1,4 @@
-#### [Wiki Home](스프링 프레임워크 핵심 기술)
+#### [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
 # 스프링 프레임워크 핵심 기술
 
 
