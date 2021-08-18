@@ -40,6 +40,7 @@ public class EventFormatter implements Formatter<Event> {
   - FormatterRegistry
   - ConversionService
   - 여러 기본 컴버터와 포매터 등록 해 줌.
+
 ![image](https://user-images.githubusercontent.com/78452555/129933489-46a77373-015d-4552-92fb-b473987df241.png)
 
 #### 스프링 부트
