@@ -1,5 +1,5 @@
 ### 15. 데이터 바인딩 추상화: PropertyEditor 
-####  org.springframework.validation.DataBinder 
+-  org.springframework.validation.DataBinder 
 - 기술적인 관점: 프로퍼티 값을 타겟 객체에 설정하는 기능  
 - 사용자 관점: 사용자 입력값을 애플리케이션 도메인 모델에 동적으로 변환해 넣어주는 기능.  
 해석하자면: 입력값은 대부분 “문자열”인데, 그 값을 객체가 가지고 있는 int, long, Boolean, Date 등 심지어 Event, Book 같은 도메인 타입으로도 변환해서 넣어주는 기능.  
