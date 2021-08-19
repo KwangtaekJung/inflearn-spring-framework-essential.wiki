@@ -13,7 +13,7 @@
   - Object와 String 간의 변환만 할 수 있어, 사용 범위가 제한적 임. (그래도 그런 경우가 대부분이기 때문에 잘 사용해 왔음. 조심해서..)
 > 스프링 웹 MVC 뿐 아니라 XML 설정 파일에 입력한 문자열을 bean이 가지고 있는 적절한 타입으로 변환해서 넣어줄 때도 사용하고 spEL에서도 사용한다.
 
-> 적절한 컨버터를 찾지 못할 경우에는 exception 발생함.  
+> 적절한 바인더를 찾지 못할 경우에는 exception 발생함.  
 `MethodArgumentConversionNotSupportedException: Failed to convert value of type 'java.lang.String' to required type 'com.example.inflearnspringframeworkessential.Event'; nested exception is java.lang.IllegalStateException: Cannot convert value of type 'java.lang.String' to required type 'com.example.inflearnspringframeworkessential.Event': no matching editors or conversion strategy found]`
 
 ```java
