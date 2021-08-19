@@ -1,5 +1,5 @@
 16. 데이터 바인딩 추상화: Converter와 Formatter  
-- PropertyEditro의 단점을 보완하기 위해 나온 인터페이스
+**PropertyEditro의 단점을 보완하기 위해 나온 인터페이스**
 
 #### [Converter](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/core/convert/converter/Converter.html)
 - S 타입을 T 타입으로 변환할 수 있는 매우 일반적인 변환기.
