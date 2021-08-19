@@ -95,6 +95,6 @@ public class AppRunner implements ApplicationRunner {
 
 #### 스프링 부트
 - 웹 애플리케이션인 경우에 DefaultFormattingConversionSerivce를 상속하여 만든 WebConversionService를 빈으로 등록해 준다.  
-  그래서 더 많은 기능을 가지고 있다. 
+  그래서 더 많은 기능을 가지고 있고 ConversionService를 주입받으면 WebConversionService가 나온다. 
 - Formatter와 Converter 빈을 찾아 자동으로 등록해 준다.  
   @Component를 사용해 빈으로만 만들어주면 예제처럼 @Configuration안에서 registry.addConverter 로 직접 등록해줄 필요가 없음. 컨버터 빈은 컨버터로 포매터 빈은 포매터로 자동으로 등록해 준다.  
