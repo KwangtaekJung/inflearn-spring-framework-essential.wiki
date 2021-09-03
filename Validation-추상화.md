@@ -42,8 +42,8 @@
 
 ***
 
-==> 하지만 이렇게 validator를 직접 작성하지 않는다. 특히나 스프링 부트를 사용하고 있다면.... ^^
-==> 하지만 복잡한 비지니스 로직이 들어가야 한다면 validator를 직접 만들어서 사용할 수도 있겠지... 
+==> 하지만 이렇게 validator를 직접 작성하지 않는다. 특히나 스프링 부트를 사용하고 있다면.... ^^  
+==> 하지만 복잡한 비지니스 로직이 들어가야 한다면 validator를 직접 만들어서 사용할 수도 있겠지...   
 - 참고로, validator를 직접 만들지 않고 제공되는 것을 사용하여, JSR 380 제약 사항을 이용해 검증하고자 할 때....
   - spring이 제공하는 validator(org.springframework.validation.Validator)를 사용해도 되고  
   - javax.validation.Validator 에서 제공하는 Validator을 주입받아 사용해도 된다.
