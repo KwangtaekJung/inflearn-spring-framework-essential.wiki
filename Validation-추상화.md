@@ -8,7 +8,7 @@ org.springframework.validation.Validator
 지원한다. ( LocalValidatorFactoryBean )
 - DataBinder에 들어가 바인딩 할 때 같이 사용되기도 한다.
 
-#### Validator 인터페이스 (spring에 있는 것인지 확인할 것!!)
+#### Validator 인터페이스 (spring에 있는 Validation인지 확인, 다른 패키지 것을 사용하지 않도록 주의 필요함.)
 - boolean supports(Class clazz): 어떤 타입의 객체를 검증할 때 사용할 것인지 결정함
 - void validate(Object obj, Errors e): 실제 검증 로직을 이 안에서 구현
   - 구현할 때 ValidationUtils 사용하며 편리 함.
