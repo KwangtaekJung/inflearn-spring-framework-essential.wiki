@@ -28,6 +28,8 @@
 - https://beanvalidation.org/
   > Jave EE 표준 스펙 중 하나
 
+
+
 #### 스프링 부트 2.3 이상 버전을 사용할 때
 > starter-validation을 의존성에 추가해주어야 한다.  
 > jakarta.validation도 포함되어 있으므로 별도로 의존성 설정해주지 않아도 됨.  
@@ -37,3 +39,13 @@
             <artifactId>spring-boot-starter-validation</artifactId>
         </dependency>
   ```
+
+***
+
+==> 하지만 이렇게 validator를 직접 작성하지 않는다. 특히나 스프링 부트를 사용하고 있다면.... ^^
+==> 하지만 복잡한 비지니스 로직이 들어가야 한다면 validator를 직접 만들어서 사용할 수도 있겠지... 
+- 참고로, validator를 직접 만들지 않고 제공되는 것을 사용하여, JSR 380 제약 사항을 이용해 검증하고자 할 때....
+  - spring이 제공하는 validator(org.springframework.validation.Validator)를 사용해도 되고  
+  - javax.validation.Validator 에서 제공하는 Validator을 주입받아 사용해도 된다.
+  - 어차피 구현체는 LocalValidatorFactoryBean로 동일하다. 이 녀석이 2가지 인터페이스를 다 상속받아 처리한다.
+  - 단, 사용방법은 조금 다르니 주의할것, 그냥 스프링에서 제공하는 validator를 사용하자!!!
