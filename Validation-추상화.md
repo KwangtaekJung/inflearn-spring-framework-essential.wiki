@@ -1,4 +1,4 @@
-org.springframework.validation.Validator  
+[org.springframework.validation.Validator](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/validation/Validator.html)  
 
 애플리케이션에서 사용하는 객체 검증용 인터페이스.  
 
