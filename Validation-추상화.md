@@ -5,7 +5,7 @@
 #### 특징
 - 어떤한 계층과도 관계가 없다. => 모든 계층(웹, 서비스, 데이터)에서 사용해도 좋다.
 - 구현체 중 하나로, JSR-303(Bean Validation 1.0)과 JSR-349(Bean Validation 1.1)을
-지원한다. ( LocalValidatorFactoryBean )
+지원한다. ( [LocalValidatorFactoryBean](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/validation/beanvalidation/LocalValidatorFactoryBean.html) )
 - DataBinder에 들어가 바인딩 할 때 같이 사용되기도 한다.
 
 #### Validator 인터페이스 (spring에 있는 Validation인지 확인, 다른 패키지 것을 사용하지 않도록 주의 필요함.)
