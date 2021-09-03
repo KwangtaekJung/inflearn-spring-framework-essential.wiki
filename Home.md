@@ -44,7 +44,7 @@
 32 : 27
 - Resource 추상화
 15 : 21
-- Validation 추상화
+- [[Validation 추상화]]
 17 : 06
 
 ### 섹션 3. 데이터 바인딩
