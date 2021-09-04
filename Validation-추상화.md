@@ -100,3 +100,7 @@ public class AppRunner implements ApplicationRunner {
         categoryService.createCategory(category);
     }
 ```
+
+#### 참고:
+ - https://beanvalidation.org/2.0/spec/#validationapi-validatorapi-methodlevelvalidationmethods
+ - https://medium.com/@gaemi/java-%EC%99%80-spring-%EC%9D%98-validation-b5191a113f5c
