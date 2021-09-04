@@ -52,7 +52,7 @@
 
 - 스프링은 직접 validate()를 명시하지 않아도 검증하는 몇 가지 방법을 제공한다.
   - @Controller에서 인자로 넘어오는 모델 속성에 @Valid 를 붙이면 WebDataBinder가 데이터 바인딩과 함께 검증도 수행하고 결과를 BindingResult에 넣어준다.
-  - @Service에 @Validated를 붙이고 매소드에서 검증할 파라미터에 @Valid를 붙이면 해당 메서드를 호출할 때 검증이 수행된다.
+  - @Service 및 @Repository 등 @Component로 등록한 Java Bean에 @Validated를 붙이고 매소드에서 검증할 파라미터에 @Valid를 붙이면 해당 메서드를 호출할 때 검증이 수행된다. 매서드에 @Valid를 붙이면 리턴 타입을 검증을 해준다.  
 ```java
 @Service
 @Validated
