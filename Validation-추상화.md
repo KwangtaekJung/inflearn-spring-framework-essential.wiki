@@ -49,3 +49,54 @@
   - javax.validation.Validator 에서 제공하는 Validator을 주입받아 사용해도 된다.
   - 어차피 구현체는 LocalValidatorFactoryBean로 동일하다. 이 녀석이 2가지 인터페이스를 다 상속받아 처리한다.
   - 단, 사용방법은 조금 다르니 주의할것, 그냥 스프링에서 제공하는 validator를 사용하자!!!
+
+- 스프링은 직접 validate()를 명시하지 않아도 검증하는 몇 가지 방법을 제공한다.
+  - @Controller에서 인자로 넘어오는 모델 속성에 @Valid 를 붙이면 WebDataBinder가 데이터 바인딩과 함께 검증도 수행하고 결과를 BindingResult에 넣어준다.
+  - @Service에 @Validated를 붙이고 매소드에서 검증할 파라미터에 @Valid를 붙이면 해당 메서드를 호출할 때 검증이 수행된다.
+```java
+@Service
+@Validated
+public class CategoryService {
+
+    public void createCategory(@Valid Category category) {
+        System.out.println("Create Category");
+    }
+}
+```
+```java
+@Component
+public class AppRunner implements ApplicationRunner {
+
+    @Autowired
+    Validator validator;  //org.springframework.validation.Validator;
+
+    @Autowired
+    CategoryService categoryService;
+
+    @Override
+    public void run(ApplicationArguments args) throws Exception {
+        System.out.println("validator: " + validator.getClass());
+
+        Item item = new Item();
+        item.setName("spring");
+
+        Category category = new Category();
+        category.setId(1234l);
+        category.setItem(item);
+
+//        BeanPropertyBindingResult bindingResult =
+//                new BeanPropertyBindingResult(category, "Errors");
+//       validator.validate(category, bindingResult);
+//
+//        System.out.println(bindingResult.hasErrors());
+//
+//        bindingResult.getAllErrors().forEach( e -> {
+//            System.out.println("=====================");
+//            Arrays.stream(e.getCodes()).forEach(System.out::println);
+//            System.out.println("-----");
+//            System.out.println(e.getDefaultMessage());
+//        });
+
+        categoryService.createCategory(category);
+    }
+```
