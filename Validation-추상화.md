@@ -102,5 +102,7 @@ public class AppRunner implements ApplicationRunner {
 ```
 
 #### 참고:
- - https://beanvalidation.org/2.0/spec/#validationapi-validatorapi-methodlevelvalidationmethods
- - https://medium.com/@gaemi/java-%EC%99%80-spring-%EC%9D%98-validation-b5191a113f5c
+- https://beanvalidation.org/2.0/spec/#validationapi-validatorapi-methodlevelvalidationmethods
+- https://medium.com/@gaemi/java-%EC%99%80-spring-%EC%9D%98-validation-b5191a113f5c
+- https://jongmin92.github.io/2019/11/18/Spring/bean-validation-1/
+- https://jongmin92.github.io/2019/11/21/Spring/bean-validation-2/
