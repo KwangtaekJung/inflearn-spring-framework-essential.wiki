@@ -32,7 +32,7 @@
 11 : 59
 - IoC 컨테이너 6부: Environment 2부. 프로퍼티
 05 : 00
-- IoC 컨테이너 7부: MessageSource
+- [[IoC 컨테이너 7부: MessageSource]]  
 08 : 51
 - IoC 컨테이너 8부: ApplicationEventPublisher
 13 : 10
