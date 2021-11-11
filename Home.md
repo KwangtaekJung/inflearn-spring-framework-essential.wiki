@@ -33,6 +33,7 @@
 - IoC 컨테이너 6부: Environment 2부. 프로퍼티
 05 : 00
 - [[IoC 컨테이너 7부: MessageSource]]  
+  - [[Configure Custom Validation MessageSource in Spring Boot]]  
   - [[MessageSource를 이용한 Exception 처리]]
 08 : 51
 - IoC 컨테이너 8부: ApplicationEventPublisher
