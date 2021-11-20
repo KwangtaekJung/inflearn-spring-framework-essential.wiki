@@ -1,6 +1,7 @@
-#### [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
 # 스프링 프레임워크 핵심 기술
-
+- 출처
+  - https://www.inflearn.com/course/spring-framework_core
+  - 백기선
 
 ## 교육과정
 23 강의
