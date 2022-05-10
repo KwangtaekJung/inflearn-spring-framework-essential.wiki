@@ -37,7 +37,7 @@
   - [[Configure Custom Validation MessageSource in Spring Boot]]  
   - [[MessageSource를 이용한 Exception 처리]]
 08 : 51
-- IoC 컨테이너 8부: ApplicationEventPublisher
+- [[IoC 컨테이너 8부: ApplicationEventPublisher]]
 13 : 10
 - IoC 컨테이너 9부: ResourceLoader
 06 : 58
