@@ -1,3 +1,10 @@
+- Bean Validation 명세
+  - Bean Validation 1.0 (JSR-303)
+  - Bean Validation 1.1 (JSR-349)
+  - Bean Validation 2.0 (JSR-380) -> 구현체(hibernate-validator:6.2.5.Final)
+
+***
+
 [org.springframework.validation.Validator](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/validation/Validator.html)  
 
 애플리케이션에서 사용하는 객체 검증용 인터페이스.  
